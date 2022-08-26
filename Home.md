@@ -27,7 +27,7 @@ I am making a call for collaborators and contributors to be part of the team tha
 
 ### Documentation
 * User Guide
-* Reference Manual
+* [Reference Manual](https://jon-marks.github.io/Yet-Another-Sudoku/index.html)
 * Programmers' Guide
 * Product Website
 
